@@ -1,0 +1,29 @@
+{
+  "name": "composite-bridge-document",
+  "version": "1.0.0",
+  "description": "Document generation system using Composite and Bridge patterns",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "clean": "rimraf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "rimraf": "^5.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IraIvanova/neo-design-patterns-hw-08.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IraIvanova/neo-design-patterns-hw-08/issues"
+  },
+  "homepage": "https://github.com/IraIvanova/neo-design-patterns-hw-08#readme"
+}
